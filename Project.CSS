@@ -1,0 +1,165 @@
+.header{
+    color: black;
+    padding-top: 50px;
+    font-size: 80px;
+
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    background-color: #252525;
+    position: fixed;
+
+}
+
+.logo{
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 90px;
+}
+.nav-links a{
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+}
+.nav-links a:hover{
+    color: #869EFB
+}
+.services p{
+    font-size: 20px;
+
+}
+.services2 p{
+    font-size: 20px;
+}
+.services{
+    border-color: black;
+    border-style: solid;
+}
+.services2{
+    border-color: black;
+    border-style: solid;
+}
+hr{
+    padding-bottom: 5px;
+    border: none;
+    height: 4px;
+    background-color: #252525;
+}
+.divist{
+    padding-left: 12px;
+}
+.Leyton{
+    padding-top: 20px;
+    border-color: black;
+    border-style: solid;
+}
+.Graham{
+    padding-top: 20px;
+    padding-left: 400px;
+    border-color: black;
+    border-style: solid;
+}
+.Noah{
+    border-color: black;
+    border-style: solid;
+}
+.Cynthia{
+    border-color: black;
+    border-style: solid;
+}
+.Avery{
+    border-color: black;
+    border-style: solid;
+}
+
+h4{
+    font-size: 90px;
+}
+.process{
+    padding-top: 50px;
+    font-size: 50px;
+    font-style: italic;
+    border-style: inset;
+}
+.team-container {
+    padding-top: 40px;
+    padding-bottom: 50px;
+}
+
+.team-container .header {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+
+.team-subtitle {
+    text-align: center;
+    color: #555;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+
+.team-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    margin-bottom: 25px;
+    height: calc(100% - 25px);
+}
+
+
+.team-card img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+
+.team-card h3 {
+    font-size: 23px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+
+.team-card .team-role {
+    color: #869EFB;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+
+.team-card p:not(.team-role) {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.6;
+}
+.team-page {
+  background: linear-gradient(135deg, #eef1ff 0%, #dfe5ff 50%, #f5f7ff 100%);
+  min-height: 100vh;
+}
+.innovator {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+.innovator img {
+  width: 450px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+}
