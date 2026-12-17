@@ -171,3 +171,13 @@ h4{
     max-width: 100%; /* Prevents overflow on small screens */
     height: auto;
 }
+.text-button {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.text-button:hover {
+    color: black;
+    text-decoration: none;
+}
